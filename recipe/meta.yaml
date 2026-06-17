@@ -1,0 +1,29 @@
+package:
+  name: ez-qt-cv
+  version: 1.0
+
+source:
+  path: ..
+
+build:
+  number: 1
+
+requirements:
+  build:
+    - python
+    - cmake
+    - ninja
+    - {{ compiler('cxx') }}
+  host:
+    - qt6-main
+    - opencv
+  run:
+    - qt6-main
+    - opencv
+
+about:
+  summary: Get started with OpenCV and Qt6 C++
+
+test:
+  commands:
+    - ezqtcv
